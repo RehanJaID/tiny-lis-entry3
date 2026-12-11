@@ -1,4 +1,4 @@
-import bisect as B,os
+import os,bisect as B
 f,=os.listdir('/input');a=iter(map(int,open('/input/'+f).read().split()))
 next(a);o=[]
 for n in a:
